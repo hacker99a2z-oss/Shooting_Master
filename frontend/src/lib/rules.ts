@@ -11,8 +11,8 @@ export function rewardForKills(kills: number): number {
   const k = Math.max(0, Math.min(MAX_ENEMIES, Math.floor(kills)));
   return k * COINS_PER_KILL;
 }
-// After every ad-unlocked game the next ad unlocks in 3 minutes. The daily free game sets no timer.
-export const AD_COOLDOWN_MS = 3 * 60 * 1000;
+// After every ad-unlocked game the next ad unlocks in 2 minutes 30 seconds. The daily free game sets no timer.
+export const AD_COOLDOWN_MS = 150_000;
 
 export const LEADERBOARD_MIN_COINS = 500;
 export const LEADERBOARD_SHOWN = 50;
