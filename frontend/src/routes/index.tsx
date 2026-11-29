@@ -297,8 +297,6 @@ function Home() {
         ))}
       </div>
 
-      <h2 className="home-section-title">How To Play</h2>
-
       {claimError && <p className="hud-panel p-3 text-center text-sm text-muted-foreground">{claimError}</p>}
       {error && <p className="hud-panel p-3 text-center text-sm text-muted-foreground">{(error as Error).message}</p>}
     </AppShell>
