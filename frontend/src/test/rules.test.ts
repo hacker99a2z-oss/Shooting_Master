@@ -10,7 +10,7 @@ describe("game rewards & difficulty", () => {
     expect(rewardForKills(7)).toBe(70);
   });
   it("can't earn for more than 12 kills", () => expect(rewardForKills(50)).toBe(120));
-  it("ad timer is 3 minutes", () => expect(AD_COOLDOWN_MS).toBe(180_000));
+  it("ad timer is 2 minutes 30 seconds", () => expect(AD_COOLDOWN_MS).toBe(150_000));
   it("minimum withdraw is $0.02", () => expect(MIN_WITHDRAW_USD).toBe(0.02));
 });
 
