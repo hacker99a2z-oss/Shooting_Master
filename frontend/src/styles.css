@@ -532,6 +532,7 @@ h2, h3 { text-shadow: 0 2px 0 color-mix(in oklab, var(--background) 70%, black);
 .home-games-card { position: relative; align-items: stretch; justify-content: flex-start; }
 .home-games-count {
   position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; margin-top: 0;
+  transform: translateY(5px);
   font-family: var(--font-display); font-size: clamp(1.5rem, 7vw, 2rem); line-height: 1;
   font-variant-numeric: tabular-nums; color: var(--foreground); text-shadow: 0 0 14px color-mix(in oklab, var(--hud-blue) 60%, transparent);
 }
